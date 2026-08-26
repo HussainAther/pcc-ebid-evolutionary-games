@@ -1,0 +1,27 @@
+[
+  {
+    "chaos": 0.0,
+    "mean_entropy_deficit": 0.0009116002161468977,
+    "nonstable_trials": 0
+  },
+  {
+    "chaos": 0.02,
+    "mean_entropy_deficit": 0.0008816511956085288,
+    "nonstable_trials": 0
+  },
+  {
+    "chaos": 0.08,
+    "mean_entropy_deficit": 0.00080420041512323,
+    "nonstable_trials": 0
+  },
+  {
+    "chaos": 0.18,
+    "mean_entropy_deficit": 0.0007082148513540754,
+    "nonstable_trials": 0
+  },
+  {
+    "chaos": 0.35,
+    "mean_entropy_deficit": 0.0006104194348472064,
+    "nonstable_trials": 0
+  }
+]

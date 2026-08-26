@@ -1,0 +1,42 @@
+{
+  "mixed_stable": {
+    "classified": "mixed-stable",
+    "mean_entropy_deficit": 0.0004827000751081862,
+    "cycle_amplitude": 0.0005855973494421362,
+    "final": [
+      0.33328887242670785,
+      0.3334518038891801,
+      0.333259323684112
+    ]
+  },
+  "cycling": {
+    "classified": "cycling",
+    "mean_entropy_deficit": 0.23425575669892548,
+    "cycle_amplitude": 0.6024036049303538,
+    "final": [
+      0.1459940626852594,
+      0.08080720353447003,
+      0.7731987337802705
+    ]
+  },
+  "biased_stable": {
+    "classified": "biased-stable",
+    "mean_entropy_deficit": 0.03735650060632747,
+    "cycle_amplitude": 0.19559577771799175,
+    "final": [
+      0.2791433206310713,
+      0.45821475690021596,
+      0.26264192246871276
+    ]
+  },
+  "large_cycle": {
+    "classified": "fixation-like",
+    "mean_entropy_deficit": 0.6704743484579266,
+    "cycle_amplitude": 0.8368151833922693,
+    "final": [
+      0.0010923734402115653,
+      0.978353788877353,
+      0.020553837682435443
+    ]
+  }
+}
